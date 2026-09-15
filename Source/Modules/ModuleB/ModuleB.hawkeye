@@ -5,7 +5,6 @@ StringUtilities.lvlib = ""
 [ModuleB.lvlib:Indirect]
 ABComm.lvlib = ""
 ACComm.lvlib = ""
-Unknown = ""
-GraphUtilities.lvclass = ""
 FileUtilities.lvlib = ""
+GraphUtilities.lvclass = ""
 UpdateStatus.lvlib = ""

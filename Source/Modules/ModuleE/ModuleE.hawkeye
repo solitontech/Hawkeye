@@ -1,6 +1,4 @@
 [ModuleE.lvlib:Direct]
-ModuleB.lvlib = ""
-ModuleC.lvlib = ""
 ModuleD.lvclass = ""
 
 [ModuleE.lvlib:Indirect]
@@ -12,5 +10,4 @@ ModuleA.lvlib = ""
 ModuleB.lvlib = ""
 ModuleC.lvlib = ""
 StringUtilities.lvlib = ""
-Unknown = ""
 UpdateStatus.lvlib = ""

@@ -29,6 +29,7 @@
 			<Item Name="StringUtilities.lvlib" Type="Library" URL="../Utilities/StringUtilities/StringUtilities.lvlib"/>
 			<Item Name="UpdateStatus.lvlib" Type="Library" URL="../Utilities/UpdateStatus/UpdateStatus.lvlib"/>
 		</Item>
+		<Item Name="TestVI.vi" Type="VI" URL="../../../HariharanAru/DespsWatch-Demo/Source/TestVI.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>

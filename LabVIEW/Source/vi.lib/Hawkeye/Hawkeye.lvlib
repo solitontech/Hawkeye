@@ -54,6 +54,7 @@
 		<Item Name="GetAllLVProjects.vi" Type="VI" URL="../SubVIs/GetAllLVProjects.vi"/>
 		<Item Name="GetApprovedList.vi" Type="VI" URL="../SubVIs/GetApprovedList.vi"/>
 		<Item Name="GetDepsList.vi" Type="VI" URL="../SubVIs/GetDepsList.vi"/>
+		<Item Name="GetLinkerVIsCache.vi" Type="VI" URL="../SubVIs/GetLinkerVIsCache.vi"/>
 		<Item Name="GetLVQualifiedName.vi" Type="VI" URL="../SubVIs/GetLVQualifiedName.vi"/>
 		<Item Name="HawkeyePathConfigLV2.vi" Type="VI" URL="../SubVIs/HawkeyePathConfigLV2.vi"/>
 		<Item Name="IsClassOrLib.vi" Type="VI" URL="../SubVIs/IsClassOrLib.vi"/>
@@ -64,6 +65,7 @@
 		<Item Name="ReadChangedFileLogPaths.vi" Type="VI" URL="../SubVIs/ReadChangedFileLogPaths.vi"/>
 		<Item Name="ReadChangedLVFilesList.vi" Type="VI" URL="../SubVIs/ReadChangedLVFilesList.vi"/>
 		<Item Name="ReadExpectedDependencies.vi" Type="VI" URL="../SubVIs/ReadExpectedDependencies.vi"/>
+		<Item Name="ReadLinkerVIsInfo.vi" Type="VI" URL="../SubVIs/ReadLinkerVIsInfo.vi"/>
 		<Item Name="ReadSectionCacheData.vi" Type="VI" URL="../SubVIs/ReadSectionCacheData.vi"/>
 		<Item Name="RegenerateLinkerCache.vi" Type="VI" URL="../SubVIs/RegenerateLinkerCache.vi"/>
 		<Item Name="SortHawkeyeList.vi" Type="VI" URL="../SubVIs/SortHawkeyeList.vi"/>
