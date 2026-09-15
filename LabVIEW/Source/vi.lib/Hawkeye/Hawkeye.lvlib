@@ -65,7 +65,9 @@
 		<Item Name="ReadChangedLVFilesList.vi" Type="VI" URL="../SubVIs/ReadChangedLVFilesList.vi"/>
 		<Item Name="ReadExpectedDependencies.vi" Type="VI" URL="../SubVIs/ReadExpectedDependencies.vi"/>
 		<Item Name="ReadSectionCacheData.vi" Type="VI" URL="../SubVIs/ReadSectionCacheData.vi"/>
+		<Item Name="RegenerateLinkerCache.vi" Type="VI" URL="../SubVIs/RegenerateLinkerCache.vi"/>
 		<Item Name="SortHawkeyeList.vi" Type="VI" URL="../SubVIs/SortHawkeyeList.vi"/>
+		<Item Name="SortUnexpectedDeps.vi" Type="VI" URL="../SubVIs/SortUnexpectedDeps.vi"/>
 		<Item Name="Unclaimed LVClass Check.vi" Type="VI" URL="../SubVIs/Unclaimed LVClass Check.vi"/>
 		<Item Name="UpdateActualDepsOfLibraries.vi" Type="VI" URL="../SubVIs/UpdateActualDepsOfLibraries.vi"/>
 		<Item Name="UpdateApprovedHawkList.vi" Type="VI" URL="../SubVIs/UpdateApprovedHawkList.vi"/>

@@ -4,10 +4,11 @@ ModuleB.lvlib = ""
 ModuleC.lvlib = ""
 
 [ModuleD.lvclass:Indirect]
+ABComm.lvlib = ""
 ACComm.lvlib = ""
+FileUtilities.lvlib = ""
+GraphUtilities.lvclass = ""
 ModuleA.lvlib = ""
 StringUtilities.lvlib = ""
 Unknown = ""
-GraphUtilities.lvclass = ""
-FileUtilities.lvlib = ""
 UpdateStatus.lvlib = ""

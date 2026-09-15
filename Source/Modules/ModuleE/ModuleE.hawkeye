@@ -1,12 +1,16 @@
 [ModuleE.lvlib:Direct]
-ModuleD.lvclass = ""
 ModuleB.lvlib = ""
 ModuleC.lvlib = ""
+ModuleD.lvclass = ""
 
 [ModuleE.lvlib:Indirect]
 ABComm.lvlib = ""
+ACComm.lvlib = ""
+FileUtilities.lvlib = ""
 GraphUtilities.lvclass = ""
 ModuleA.lvlib = ""
+ModuleB.lvlib = ""
+ModuleC.lvlib = ""
 StringUtilities.lvlib = ""
-UpdateStatus.lvlib = ""
 Unknown = ""
+UpdateStatus.lvlib = ""

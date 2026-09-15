@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-06-24 12:18:50" Modified_Date="2026-07-13 14:14:28" Creator="hariharan.arumugam" Comments="" ID="8a4de025da0d2310618561b03de3d3c9">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-06-24 12:18:50" Modified_Date="2026-09-15 11:06:40" Creator="hariharan.arumugam" Comments="" ID="a18e56fbe686e48b21c80a529c287383">
   <Library_General_Settings>
     <Package_File_Name>Hawkeye</Package_File_Name>
-    <Library_Version>1.0.0.3</Library_Version>
+    <Library_Version>1.0.0.4</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>Source</Library_Source_Folder>
     <Library_Output_Folder>..\Builds</Library_Output_Folder>
@@ -38,7 +38,6 @@ Available in: Tools -&gt; HAWKEYE
 
     Initialize Hawkeye
     Regenerate Hawkeye List
-    Regenerate Linker Cache
     Find Unexpected Dependencies
     Find Dependency Chain</Description>
       <Copyright/>
@@ -232,7 +231,7 @@ Available in: Tools -&gt; HAWKEYE
         <Path>Source\vi.lib\Hawkeye\AutomatedChecks</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>28B47DE9BB01F255F1B606DFF600E3AD</GUID>
+      <GUID>8E74012859B31617CDE3302EB7D11DD1</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -295,7 +294,7 @@ Available in: Tools -&gt; HAWKEYE
         <Path>Source\vi.lib\Hawkeye\AutomatedChecks\UpdateActualDepsList.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>8E2AA0A3216FBF5DF6885DA38EF0BFB3</GUID>
+      <GUID>852EB7AD310DB64B7682F5408645E65D</GUID>
     </Functions_Palette_Data>
   </Library_Palette_Definition>
 </VI_Package_Builder_Settings>
